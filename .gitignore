@@ -1,0 +1,16 @@
+# Derby database files (generated at runtime)
+LibraryDB/
+derby.log
+
+# Eclipse build output
+bin/
+
+# Reports (generated at runtime)
+reports/*.csv
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Java class files
+*.class
